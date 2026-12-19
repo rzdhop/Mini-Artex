@@ -1,0 +1,11 @@
+# LLM providers (install what you use; both are cheap to keep anyway)
+anthropic>=0.40
+openai>=1.50
+
+# core
+pydantic>=2.6
+requests>=2.31
+
+# notebook runtime
+jupyter>=1.0
+ipython>=8.18
